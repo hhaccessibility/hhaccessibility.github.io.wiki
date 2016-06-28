@@ -1,4 +1,4 @@
-Welcome to the hhaccessibility.github.io wiki!
+Welcome to the **hhaccessibility.github.io wiki!**
 
 The tentative plan seems to be:
 
