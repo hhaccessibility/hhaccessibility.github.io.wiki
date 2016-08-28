@@ -6,7 +6,7 @@ The tentative plan seems to be:
 
 2. **(Started.. db/create_tables.sql created)** Use what we learn to design a database structure/schema that is somewhat consistent with other data sources to minimize data loss when we import and trouble for other developers who may want to consume our api's.
 
-3. Publish an API for accessing our database.
+3. Develop a website, native mobile application or both which work with a published API.
 
-4. Develop a website, native mobile application or both which work with that published API.
+4. Document the published API to help other application developers use it.
 
