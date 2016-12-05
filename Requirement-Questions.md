@@ -1,0 +1,4 @@
+## How will personalized accessibility be calculated?  What questions should be asked on the user profile and how should their answers affect the personalized accessibility calculations?
+A simple answer to this would be that we ask exactly the same questions that are asked on the location checklist and we only use 'yes' answers to affect the personalized accessibility results.  For example, if a user needs a ramp and nothing else from the checklist the 'Entrance' category is the only category to show in the location's profile and it is either 100%(has a ramp) or 0% accessible(no ramp).  The good lighting question would have no affect on the result.
+
+I suggest we have a question asking if they ever use a screen reader for websites because this question could help us switch to more screen reader-friendly elements.
