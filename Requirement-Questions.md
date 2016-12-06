@@ -7,4 +7,8 @@
 - "Are you legally blind?" (4+ associated checklist questions and could eliminate the need for the braille question above)
 - "Are you hard of hearing or deaf?" (2+ associated checklist questions like "Closed captioning", "Assisted Listening" )
 
+The main advantage with this option would be getting more information with fewer questions.  It prevents users from making likely mistakes such as selecting braille under one question category(public areas) but missing another question for braille(amenities).  The main drawback to going with this exclusively is that users could lose that finer level of control.
+
+**Yet another option** is that we could mix the options together by treating questions like 'Are you legally blind?' as a profile question that branches into all its associated location checklist questions too.
+
 In addition to the profile questions that affect the personalized accessibility ratings, we should have a **question or 2 to optimize the web application for the user**'s disabilities.  A screen reader for websites because this question could help us switch to more screen reader-friendly elements in our web application.  For example, a Google map won't be screen reader friendly but a list of location names and addresses might be.
