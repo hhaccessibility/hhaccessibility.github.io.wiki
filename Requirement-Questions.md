@@ -14,6 +14,8 @@
 In addition to the profile questions that affect the personalized accessibility ratings, we should have a **question or 2 to optimize the web application for the user**'s disabilities.  A screen reader for websites because this question could help us switch to more screen reader-friendly elements in our web application.  For example, a Google map won't be screen reader friendly but a list of location names and addresses might be.
 
 from Stephanos
+
+
 In the last UI meeting with Blandine, Areeba and Rumana we discussed to have the option 1 but basically with the main categories PARKING, ENTRANCE, etc and when the user clicks one of them, the selection applies to all sub-criteria and then he can de-select whatever he does not want. By the way, we decided to have Braille as a separate item and top of the criteria list. I worry a bit about Option 2 because of its drawbacks. Option 3 makes a bit more sense. We have to be careful though on deciding the right criteria under each user's need Cognitive/Sensory needs, Hearing needs, Physical needs, Visual needs and their combination. An advantage of this is that the user will not have to go through the long list of criteria but select the group of criteria based on his needs.
 
 I think we need Anne and Tracey's input on this. We should discuss this in our next meeting or they can comment here.
