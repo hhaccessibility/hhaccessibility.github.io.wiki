@@ -1,4 +1,4 @@
-Welcome to the **Access Locator wiki!**
+Welcome to the **AccessLocator wiki!**
 
 The tentative plan seems to be:
 
