@@ -13,6 +13,8 @@
 
 In addition to the profile questions that affect the personalized accessibility ratings, we should have a **question or 2 to optimize the web application for the user**'s disabilities.  A screen reader for websites because this question could help us switch to more screen reader-friendly elements in our web application.  For example, a Google map won't be screen reader friendly but a list of location names and addresses might be.
 
+Another question beyond its link to the checklist question would be asking what sex of bathroom they use if given a choice of male or female.  This could be useful at determining which sex the bathroom ratings are applicable to.
+
 ###from Stephanos:
 
 
