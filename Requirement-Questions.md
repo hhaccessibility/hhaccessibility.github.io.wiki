@@ -21,7 +21,7 @@ _**[Answer] The application is not disability specific. The core functionality i
 
 Another question beyond its link to the checklist question would be asking what sex of bathroom they use if given a choice of male or female.  This could be useful at determining which sex the bathroom ratings are applicable to.
 
-_** [Answer] We didn't discuss this one. I will ask the question to get a clear answer. But at one of the discussions, we decided not to ask for the user gender in the profile**_
+_**[Answer] We didn't discuss this one. I will ask the question to get a clear answer. But at one of the discussions, we decided not to ask for the user gender in the profile**_
 
 ###from Stephanos:
 
