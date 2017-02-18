@@ -1,0 +1,27 @@
+***Say you are working on a new issue***:
+
+1. git branch issue-63      // assuming 63(sign up page) is the issue you’re working on
+1. git checkout issue-63
+1. Implement and test the changes you want.
+1. git add file1.txt
+1. git add file2.txt   //////////// any files you updated
+1. git commit –m “app: changed files… describe this better”
+1. git push origin issue-63 –f   //////////// to get the branch on github
+
+***Say you want to get some changes that were merged recently on github.***
+
+1.	Commit changes to your non-master branch like issue-63 if there are any.
+2.	git checkout master
+3.	git pull origin master
+
+***Say you want to get latest changes on a branch you’re working on:***
+
+1.	Same steps as above to get latest on your master branch.
+2.	git checkout issue-63 (whatever branch you’re working on)
+3.	git rebase issue-63
+4.	Either it says “Successfully rebased…” after 10 seconds or so and your done or you’ll run into a rebase conflict which is handled by the next steps.
+5.	git status  (shows you what files need manual review for rebasing)
+6.	Update the files.  The ones needing review should have lines like >>>>>>>  and <<<<< marking lines needing your attention.
+7.	When you’re satisfied with the changes, run “git add file1.txt”  assuming that’s a file you manually updated.  Add all the files you updated.
+8.	git rebase --continue
+9.	You might have to do steps 6 and 7 more than once but eventually you should get to the “Successfully rebased…” message from step 4.
