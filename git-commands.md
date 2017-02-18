@@ -27,4 +27,5 @@
 9.	You might have to do steps 6 and 7 more than once but eventually you should get to the “Successfully rebased…” message from step 4.
 
 ***Referencing an issue or pull request***
+
 To reference an issue or pull request on github, add a #{issue or pull request number} to your git commit message.  For example, #216 will point to issue 216(User Profile: State/Province/Territory "region" Data Table).
