@@ -1,4 +1,4 @@
-This is a template to explain what the expectations are for the Diasability Criteria Discovery activity.
+This is a template to explain what the expectations are for the Disability Criteria Discovery activity.
 
 We have created teams to go and evaluate the list of criteria that was provided by JMCC with the following objectives in mind:
 
