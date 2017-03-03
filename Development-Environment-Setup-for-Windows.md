@@ -35,14 +35,16 @@ npm install -g gulp-cli
 
 1. Copy a .env file you should have received in an email to your hhaccessibility.github.io\app directory.  You may need to use a terminal/console to rename env to .env after pasting the file due to Explorer not thinking it is valid to create a file named ".env".
 1. Test that everything worked.
-***
 cd c:\accesslocator\hhaccessibility.github.io\app
+
 gulp
+
 php artisan serve
-***
+
 Hit CTRL and C or CTRL and x at the same time to stop the server.
-***
+
 php artisan migrate
+
 php artisan db:seed
-***
+
 For more detail on what those commands do and mean, consult app\README.md.
