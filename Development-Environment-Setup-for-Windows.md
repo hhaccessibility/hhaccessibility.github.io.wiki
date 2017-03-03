@@ -39,9 +39,10 @@ npm install -g gulp-cli
 cd c:\accesslocator\hhaccessibility.github.io\app
 gulp
 php artisan serve
-
+***
 Hit CTRL and C or CTRL and x at the same time to stop the server.
+***
 php artisan migrate
 php artisan db:seed
-
+***
 For more detail on what those commands do and mean, consult app\README.md.
