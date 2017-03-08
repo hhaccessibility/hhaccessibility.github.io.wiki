@@ -30,8 +30,15 @@ git clone https://github.com/hhaccessibility/hhaccessibility.github.io.git
 cd c:\accesslocator\hhaccessibility.github.io\app
 npm install
 npm install -g gulp-cli
+npm install gulp
 
 1. Create a MySQL database named hhaccessibility.  You can do this using phpmyadmin in a web browser while running WAMP installation or using the mysql command in a terminal.
+
+1. Install composer.  Download the installer executable from https://getcomposer.org/download/ and run it.
+
+Reopen a command window and test that the "composer" command is recognized.
+
+Run "composer install".
 
 1. Copy a .env file you should have received in an email to your hhaccessibility.github.io\app directory.  You may need to use a terminal/console to rename env to .env after pasting the file due to Explorer not thinking it is valid to create a file named ".env".
 1. Test that everything worked.
