@@ -1,3 +1,5 @@
+If you are doing any of these processes with git, you may need to use the vim text editor and may also be interested in commands described at [Basic-VIM-commands](https://github.com/hhaccessibility/hhaccessibility.github.io/wiki/Basic-VIM-commands).
+
 ***Say you are working on a new issue***:
 
 1. git branch issue-63      // assuming 63(sign up page) is the issue you’re working on
