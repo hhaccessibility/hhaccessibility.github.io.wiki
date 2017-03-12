@@ -1,4 +1,4 @@
-**VIM** is the console-based text editor you see by default in Windows when you use commands like 'git rebase -i master'.  vim is a lot to get used to but luckily there's only a few things needed to get most things done.
+**VIM** is the console-based text editor you see by default in Windows when you use commands like 'git rebase -i master'.  vim is a lot to get used to but luckily there's only a few keyboard shortcuts needed to get most of our work done on AccessLocator.
 
 
 **Command Mode**
