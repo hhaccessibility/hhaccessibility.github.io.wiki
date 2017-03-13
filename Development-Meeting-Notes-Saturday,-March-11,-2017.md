@@ -1,7 +1,14 @@
+
+### Members Present
+* Zoya
+* Baseer
+* Sukhamrit
+* Navroop
+* Amolbir
+* Avi
+
 ### Ultra Brief Summary
 We discussed mostly how to get the "Ready for testing" work done quickly, a few roadblocks people faced, and matched most people up with issues.  A few students still need issues and Josh is planning to make a few more "help wanted" issues available for them.
-
-Attendees included: Zoya, Baseer, Sukhamrit, Navroop, Amolbir, Avi.
 
 ### Ready for testing
 All issues with Ready for testing label were reviewed to look for any remaining test procedure and testing work.
