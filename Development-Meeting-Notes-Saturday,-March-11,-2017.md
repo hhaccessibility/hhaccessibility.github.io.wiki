@@ -1,3 +1,5 @@
+## Meeting Minutes
+DATE: Friday March 3rd, 2017 START TIME: 7:00 PM LOCATION: CAW
 
 ### Members Present
 * Zoya
