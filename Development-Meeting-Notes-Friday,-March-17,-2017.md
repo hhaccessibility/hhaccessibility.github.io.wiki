@@ -18,10 +18,14 @@ We gathered estimated hours for February, reminded everyone the high priority of
 
 ### Baseer
 - 18 hours reported for February
-- Cleared up a few questions regarding 
+- It looked like Baseer finished all the "Ready for testing" and discovery activities earlier assigned to him earlier on Friday
+- Cleared up a few questions regarding https://github.com/hhaccessibility/hhaccessibility.github.io/issues/204
+- Baseer added the field to the migration script but still needed to test using 'php artisan serve' to verify that the field gets added to the user table
+- Baseer asked where or how to save the randomized password token and was pointed to the PasswordRecoveryController.php file
 
 ### Kim
 - Kim's hours were reported earlier to Blandine so I didn't ask for them.
 - Began a Java implementation for https://github.com/hhaccessibility/hhaccessibility.github.io/issues/26
-- She has some 
+- She wrote a Java program to send an HTTP request to jaccede api but was getting error messages in the returned HTML.
+- WireShark was installed to help her check the format of HTTP requests sent from her Java application
 
