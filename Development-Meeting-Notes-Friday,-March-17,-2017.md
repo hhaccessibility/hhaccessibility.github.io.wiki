@@ -1,8 +1,8 @@
 ### Attendees
-Areeba
-Baseer
-Balraj
-Kim
+- Areeba
+- Baseer
+- Balraj
+- Kim
 
 ### Ultra Brief Summary
 
