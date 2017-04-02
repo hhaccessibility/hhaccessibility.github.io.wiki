@@ -7,8 +7,8 @@ DATE: Saturday April 1, 2017 START TIME: 6:00 PM LOCATION: CAW
 - Josh Greig (author of these meeting notes)
 
 ## Developments through the week
-- An FAQ feature was added to app.accesslocator.com based on feedback from Kim's app comparison
-- The Overview link was removed from app.accesslocator.com
+- An FAQ feature was added to the project and can be seen at http://app.accesslocator.com based on feedback from Kim's app comparison
+- The Overview link was removed from http://app.accesslocator.com
 
 ## Sukhamrit
 - Discussed the first subtask from https://github.com/hhaccessibility/hhaccessibility.github.io/issues/254 and Josh demonstrated how it could be completed using his laptop
