@@ -21,6 +21,7 @@ DATE: Saturday April 1, 2017 START TIME: 6:00 PM LOCATION: CAW
     - strengths and weaknesses for each application
     - recommended improvements to AccessLocator
 - Given that Amolbir already contributed to the team discovery activity with Sukhamrit, adding some additional comments based on Amolbir's individual perspective on the criteria was suggested.
+- Amolbir and Sukhamrit asked if Amolbir could have his VIP program extended by a couple weeks to give more time around exams.
 
 ## Kim
 - Through the week, Kim switched from writing an application to work directly with jaccede's API to using Selenium to control a web browser that navigates jaccede
