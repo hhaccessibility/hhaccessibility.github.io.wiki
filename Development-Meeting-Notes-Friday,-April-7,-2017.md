@@ -15,7 +15,7 @@ DATE: Friday April 7, 2017 START TIME: 7:00 PM LOCATION: CAW
 
 ## Sukhamrit
 - Blandine and Josh interviewed Sukhamrit for the VIP program
-- Sukhamrit's last final exam will be April 17 and he says he'll get all 3 subtasks of https://github.com/hhaccessibility/hhaccessibility.github.io/issues/254 before April 20.  A github comment said all would be complete by April 15 but the discussion in the meeting made it sound like he could finish it a few days later.
+- Sukhamrit's last final exam will be April 17 and he says he'll get all 3 subtasks of https://github.com/hhaccessibility/hhaccessibility.github.io/issues/254 before April 20.  A github comment said all would be complete by April 15 but the discussion in the meeting made it sound like he would have a few extra days to finish it.
 
 ## Amolbir
 - Blandine and Josh interviewed Amolbir for the VIP program
