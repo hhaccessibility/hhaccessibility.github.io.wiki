@@ -1,8 +1,9 @@
 DATE: Friday April 7, 2017 START TIME: 7:00 PM LOCATION: CAW
 
 ## Attendees
-* Amolbir
 * Sukhamrit
+* Amolbir
+* Areeba
 * Josh
 * Blandine
 
