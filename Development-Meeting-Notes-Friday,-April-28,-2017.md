@@ -13,4 +13,6 @@ DATE: Friday April 28, 2017 START TIME: 7:00 PM LOCATION: CAW END TIME: 9:00 PM
 - Navroop and Sukhamrit are in India on vacation
 
 ## Brief Summary
-No one came in person to the meeting but Bruce and Josh discussed some of the Digifest event.  It sounded like there was an emphasis on projects involving virtual reality.  Stephanos mentioned a few days earlier the possibility of getting funding for a 3D-oriented spinoff project that could focus on virtual tours of modeled locations but this would need a lot more discussion.  We have a location link feature that can link to any website including a new one offering a virtual tour of the specific location so this other project could be almost completely independent of AccessLocator.
+No one came in person to the meeting but Bruce and Josh discussed some of the Digifest event.  It sounded like there was an emphasis on projects involving virtual reality.
+
+Stephanos mentioned a few days earlier the possibility of getting funding for a 3D-oriented spinoff project that could focus on virtual tours of modeled locations but this would need a lot more discussion.  We have a location link feature that can link to any website including a new one offering a virtual tour of the specific location so this other project could be almost completely independent of AccessLocator.
