@@ -47,8 +47,10 @@ Clone the repository on your laptop.  Pick a directory and add your repository. 
 1. Run "composer install".
 1. Copy a .env file you should have received in an email to your hhaccessibility.github.io\app directory.  You may need to use a terminal/console to rename env to .env after pasting the file due to Explorer not thinking it is valid to create a file named ".env".
 
-### Test that everything worked.
+### Create Database
 1. Create a mysql database called hhaccessibility.  You can use mysql command line or phpmyadmin to do this.
+
+### Test that everything worked.
 1. cd c:\accesslocator\hhaccessibility.github.io\app
 1. gulp
 1. php artisan serve
