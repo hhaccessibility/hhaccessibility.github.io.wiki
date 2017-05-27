@@ -22,11 +22,13 @@ DATE: Friday May 26, 2017 START TIME: 7:00 PM LOCATION: CAW END TIME: 9:00 PM
 - We discussed meaning of the issue labels.  Jared asked for some documentation to review later.  Below is a description of how the labels are affected by the issue work process.  The labels and process may change but these steps should be current as of May 26, 2017.
 - We discussed the various stages an issue would go through from: 
     1. Having a "Help Wanted" and "New" label 
-    1. to getting assigned to someone work on it.  This is when "Help Wanted" would be removed.
+    1. to getting assigned to someone who will work on it.  This is when "Help Wanted" would be removed.
     1. to assigned.  Can still have a "New" label on it.
     1. to the assigned developer "Working on it".  "New" should be removed.
-    1. to it getting in a pull request and having "Working on it" removed
-    1. to getting reviewed, merged, deployed on app.accesslocator.com and marked "Ready for testing"
+    1. to it getting in a pull request and having "Working on it" removed.
+    1. The pull request review step may involve some back and forth between Josh and the assigned developer.  The review will look at code quality and double check that requirements were met.
+    1. to merged, deployed on app.accesslocator.com and marked "Ready for testing".  Josh would handle this step after the code review passes.
+    1. A third person will test the work on app.accesslocator.com.  This is basically another set of eyes to verify that the work is ready for the next release to demo.accesslocator.com.  When this testing passes, the issue will be closed.
 
 ## Bruce
 - Bruce continued work on [#204](https://github.com/hhaccessibility/hhaccessibility.github.io/issues/204) and we discussed some of the technical details around how the password token would be remembered in the form.  This continued a conversation started in a pull request.
