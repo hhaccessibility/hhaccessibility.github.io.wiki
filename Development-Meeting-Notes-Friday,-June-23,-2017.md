@@ -2,8 +2,8 @@ DATE: Friday June 23, 2017 START TIME: 7:00 PM LOCATION: CAW
 
 ## Attendees
 
-- Terence
-- Josh
+- Terence Yep
+- Josh Greig
 
 ## Developments since last meeting
 
