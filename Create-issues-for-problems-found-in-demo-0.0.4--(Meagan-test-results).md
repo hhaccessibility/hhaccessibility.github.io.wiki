@@ -3,9 +3,9 @@ _Create issues for the problems below. After the issue is created, add the issue
 
 1. Sign Up - After sign up, the screen indicates that a verification email was sent. The user is still able to sign in and access the site as usual even without verifying. [#382](https://github.com/hhaccessibility/hhaccessibility.github.io/issues/382)
 
-1. Sign In - Remember Me should remain checked when a user has selected Remember Me the previous time that they signed in. 
+1. Sign In - Remember Me should remain checked when a user has selected Remember Me the previous time that they signed in. [#383](https://github.com/hhaccessibility/hhaccessibility.github.io/issues/383)
 
-1. Sign In - Timeout causes internal 500 error
+1. Sign In - Timeout causes internal 500 error. [#384](https://github.com/hhaccessibility/hhaccessibility.github.io/issues/384)
 
 1. Profile - ‘Accessibility requirements’ checklist toggles are not able to be closed
 
