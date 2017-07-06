@@ -1,5 +1,5 @@
 ### **Access Locator Demo 0.0.4 Review**
-_Create issues for the problems below. After the issue is created, add the issue number beside the problem description here to avoid redundancies._
+_Create issues for the problems below. After the issue is created, add the issue number beside the problem description here to avoid duplicates._
 
 1. Sign Up - After sign up, the screen indicates that a verification email was sent. The user is still able to sign in and access the site as usual even without verifying.  
 
