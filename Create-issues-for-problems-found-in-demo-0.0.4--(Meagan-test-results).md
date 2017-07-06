@@ -21,5 +21,5 @@ _Create issues for the problems below. After the issue is created, add the issue
 
 1. Search Index - Map - There is no way to navigate around the map (only zoom in and out). For best UX, allow the user to click and drag around the map. 
 
-1. Mobile (LG G4) - Contact Form - The Send Message button is cut off (only about half of the button is visible)
+1. Mobile (LG G4) - Contact Form - The Send Message button is cut off (only about half of the button is visible) [#385](https://github.com/hhaccessibility/hhaccessibility.github.io/issues/385)
 
