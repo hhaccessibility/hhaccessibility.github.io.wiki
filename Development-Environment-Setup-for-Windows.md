@@ -1,5 +1,10 @@
 This article is intended to help people set up new personal computers that use Windows for work on the project.
 
+### Fork the project
+1. Navigate to https://github.com/hhaccessibility/hhaccessibility.github.io/
+1. Click the "Fork" button.
+
+
 ### Install WAMP.
 1. Go to the "Download" section on http://www.wampserver.com/en/ and download either the 64 bit or 32 bit version.  
 1. Use only default settings wherever possible in the installer to keep things simple and easy to remember.  If you're forced to add a non-empty password, keep it really simple like 1234 since the password may be readable by others anyway if you get stuck.
