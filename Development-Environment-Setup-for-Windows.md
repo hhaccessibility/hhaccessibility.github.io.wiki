@@ -6,6 +6,8 @@ This article is intended to help people set up new personal computers that use W
 
 
 ### Install WAMP.
+If you already have XAMPP installed, WAMP shouldn't be necessary since WAMP fills essentially the same role.
+
 1. Go to the "Download" section on http://www.wampserver.com/en/ and download either the 64 bit or 32 bit version.  
 1. Use only default settings wherever possible in the installer to keep things simple and easy to remember.  If you're forced to add a non-empty password, keep it really simple like 1234 since the password may be readable by others anyway if you get stuck.
 
