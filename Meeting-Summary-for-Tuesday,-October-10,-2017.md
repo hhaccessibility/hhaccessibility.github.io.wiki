@@ -9,7 +9,7 @@
 - Josh Greig
 - Prince Seth
 - Simranjeet Singh
-- Stephanos
+- Stephanos Mavromoustakos
 - Yashankit Mehla
 
 ## OVERVIEW
