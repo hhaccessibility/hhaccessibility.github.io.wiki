@@ -1,3 +1,6 @@
+## TIME
+6:30pm - 8:00pm, Tuesday, October 10, 2017
+
 ## LOCATION
 - University of Windsor's Essex Building Room 120
 
