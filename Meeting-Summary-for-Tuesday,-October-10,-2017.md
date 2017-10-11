@@ -1,0 +1,26 @@
+## LOCATION
+- University of Windsor's Essex Building Room 120
+
+## ATTENDEES
+- Blandine Fongue
+- Josh Greig
+- Prince Seth
+- Simranjeet Singh
+- Stephanos
+- Yashankit Mehla
+
+## OVERVIEW
+The meeting introduced three new team members to AccessLocator.  Blandine gave a brief explanation of the github issue life cycle, a tour of the application at http://demo.accesslocator.com, and showed http://accesslocator.com.
+
+## NEW MEMBERS
+This included two Volunteer Internship Program(VIP) volunteers: Prince Seth and Yashankit. Simran joined the team to become a better web developer and get more practice with Laravel.  Prince Seth had some experience with Subversion(SVN), applied to both software developer and graphic design positions.  Yashankit applied to a software developer/tester position.
+
+## LOCATION REPORT UPDATE
+During the meeting, Blandine mentioned an upcoming change request for the location report that included a map such as http://demo.accesslocator.com/location-report/1.  This change included the following points:
+- All left-pointing arrows removed.
+- The blue popup should be initially hidden and would open when clicking on the marker.
+- The marker would include a plus sign or something to indicate that it was clickable.
+
+## Simran's environment
+Josh helped Simran fix some trouble with getting AccessLocator running in his laptop.  The problem came down to not copying the .env file from the email.  More specifically, Simran was trying to adjust a .env file into a working state but didn't set the DB_CONNECTION=hhaccessibility.  Copying the .env file from the email worked.
+
