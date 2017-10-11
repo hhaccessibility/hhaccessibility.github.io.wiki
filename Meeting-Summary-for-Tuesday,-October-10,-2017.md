@@ -13,7 +13,7 @@
 - Yashankit Mehla
 
 ## OVERVIEW
-The meeting introduced three new team members to AccessLocator.  Blandine gave a brief explanation of the github issue life cycle, a tour of the application at http://demo.accesslocator.com, and showed http://accesslocator.com.
+The meeting introduced three new team members to AccessLocator.  Blandine gave a brief explanation of the github issue life cycle, a tour of the application at http://demo.accesslocator.com, showed http://accesslocator.com, and https://github.com/hhaccessibility/hhaccessibility.github.io/wiki/.
 
 ## NEW MEMBERS
 This included two Volunteer Internship Program(VIP) volunteers: Prince Seth and Yashankit. Simran joined the team to become a better web developer and get more practice with Laravel.  Prince Seth had some experience with Subversion(SVN), applied to both software developer and graphic design positions.  Yashankit applied to a software developer/tester position.
