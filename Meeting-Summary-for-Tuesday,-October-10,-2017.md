@@ -30,5 +30,4 @@ During the meeting, Blandine mentioned an upcoming change request for the locati
 Blandine will be creating rough sketches to express how she wants the changes to look.
 
 ## Simran's Development Environment
-Josh helped Simran fix some trouble with getting AccessLocator running in his laptop.  The problem came down to not copying the .env file from the email.  More specifically, Simran was trying to adjust a .env file into a working state but didn't set the DB_CONNECTION=hhaccessibility.  Copying the .env file from the email worked.
-
+Simran followed [some instructions](https://github.com/hhaccessibility/hhaccessibility.github.io/wiki/Development-Environment-Setup-for-Windows) earlier in the day but got stuck with some database-related errors mentioning that a configuration wasn't written.  Josh helped Simran fix some trouble with getting AccessLocator running in his laptop.  The problem came down to not copying the .env file from the email.  More specifically, Simran was trying to adjust a .env file into a working state but didn't set the DB_CONNECTION=hhaccessibility.  Copying the .env file from the email worked.
