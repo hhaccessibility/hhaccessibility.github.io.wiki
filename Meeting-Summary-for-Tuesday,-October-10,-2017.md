@@ -24,6 +24,6 @@ During the meeting, Blandine mentioned an upcoming change request for the locati
 - The blue popup should be initially hidden and would open when clicking on the marker.
 - The marker would include a plus sign or something to indicate that it was clickable.
 
-## Simran's environment
+## Simran's Development Environment
 Josh helped Simran fix some trouble with getting AccessLocator running in his laptop.  The problem came down to not copying the .env file from the email.  More specifically, Simran was trying to adjust a .env file into a working state but didn't set the DB_CONNECTION=hhaccessibility.  Copying the .env file from the email worked.
 
