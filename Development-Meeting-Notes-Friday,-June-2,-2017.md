@@ -1,7 +1,7 @@
 DATE: Friday June 2, 2017 START TIME: 7:00 PM LOCATION: CAW END TIME: 9:00 PM
 
 ## Attendees
-- Josh
+- Josh (author of these meeting notes)
 - Balraj
 - Navroop
 
