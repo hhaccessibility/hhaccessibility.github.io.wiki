@@ -29,5 +29,8 @@ During the meeting, Blandine mentioned an upcoming change request for the locati
 
 Blandine will be creating rough sketches to express how she wants the changes to look.
 
+## UNIVERSAL vs PERSONAL on LOCATION REPORT
+Stephanos asked why we have the Universal and Personal buttons on the location report.  The answer was to have the application teach the user about the difference and how their ratings for the location will be personalized when they fill out their profiles.  When users hit "Personal" without being signed in, they also see a message encouraging them to create a free account to make the location's ratings fit their accessibility needs.
+
 ## Simran's Development Environment
 Simran followed [some instructions](https://github.com/hhaccessibility/hhaccessibility.github.io/wiki/Development-Environment-Setup-for-Windows) earlier in the day but got stuck with some database-related errors mentioning that a configuration wasn't written.  The problem came down to not copying the .env file from an email.  More specifically, Simran was trying to adjust a .env file into a working state but didn't set the DB_CONNECTION=hhaccessibility.  Copying the .env file from the email worked.
