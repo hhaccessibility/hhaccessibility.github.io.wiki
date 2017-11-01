@@ -34,7 +34,8 @@ Clone the repository on your laptop.  Pick a directory and add your repository. 
 1. cd c:/
 1. mkdir accesslocator
 1. cd accesslocator
-1. git clone https://github.com/hhaccessibility/hhaccessibility.github.io.git
+1. git clone https://github.com/{your github username}/hhaccessibility.github.io.git
+Substitute {your github username} with your github username.  The URL should match the one for your fork of the repository.
 
 ### Install npm.
 1. Consider if you're using 64 bit windows or not and pick the appropriate installer from https://nodejs.org/en/download/
