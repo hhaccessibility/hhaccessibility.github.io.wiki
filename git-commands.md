@@ -1,6 +1,7 @@
 If you are doing any of these processes with git, you may need to use the vim text editor and may also be interested in commands described at [Basic-VIM-commands](https://github.com/hhaccessibility/hhaccessibility.github.io/wiki/Basic-VIM-commands).
 
-***Say you are pushing up and get a permissions issue***
+***Say you are pushing up and get a permissions issue***:
+
 If you forked the main repository, you may not have write permission on the original repository.
 
 To get around this, push to your fork instead.
