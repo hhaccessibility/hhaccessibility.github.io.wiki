@@ -11,7 +11,7 @@ git remote set-url origin https://github.com/your_username/hhaccessibility.githu
 
 ***Say your fork's master branch is behind the main repository's master***
 Run something like this:
-# Let "upstream" represent the main project repository.
+\# Let "upstream" represent the main project repository.
 1. git remote add upstream https://github.com/hhaccessibility/hhaccessibility.github.io.git
 1. git checkout master
 \# Download latest from the main repository instead of your fork.
