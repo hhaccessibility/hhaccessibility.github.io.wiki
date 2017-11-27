@@ -13,15 +13,15 @@ git remote set-url origin https://github.com/your_username/hhaccessibility.githu
 
 Run something like this:
 
-\# Let "upstream" represent the main project repository.
 1. git remote add upstream https://github.com/hhaccessibility/hhaccessibility.github.io.git
+\# Let "upstream" represent the main project repository.
 1. git checkout master
-\# Download latest from the main repository instead of your fork.
 1. git pull upstream master
-\# Update your fork's master branch to include latest from the main repository.
+\# Download latest from the main repository instead of your fork.
 1. git push origin master -f
-\# Start rebasing your branch on latest.
+\# Update your fork's master branch to include latest from the main repository.
 1. git checkout issue-244
+\# Start rebasing your branch on latest.
 1. git rebase -i master
 1. git push origin issue-244 -f
 
