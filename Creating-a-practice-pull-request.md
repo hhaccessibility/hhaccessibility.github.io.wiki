@@ -4,5 +4,6 @@ A few command sequences are explained on the [git commands wiki](https://github.
 
 Create a pull request using the following steps:
 1. Create a new branch.
+1. Do a minor change and commit it.  It doesn't matter what change you make.  You could just add an extra character readme.md.
 1. Push up your branch.
-1. Go on github at the list of branches and click a button "New Pull Request".
+1. Go on github at the list of branches and click a button "New Pull Request" for your new branch.
