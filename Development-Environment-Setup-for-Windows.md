@@ -23,6 +23,11 @@ Check if you have a folder like C:\wamp\bin\php\php7.0.10 with your wamp install
 If you don't have a directory for php 7 or later, download a zip from http://windows.php.net/qa/.  Extracting to a subdirectory of C:\wamp\bin\php would be good.  Update your PATH environment variable to include your new directory containing php.exe.
 ***
 This step is complete when you can open a terminal/console window, type 'php -v' and see 7 or later.
+
+### Verify that the JSON datatype is supported in your database server
+- JSON was introduced in MySQL 5.7.8 so if you have an older version, upgrade it.  You're encouraged to use the latest version of MySQL.
+- If you installed MariaDB instead of MySQL, install MySQL also and make sure it is at least version 5.7.8.
+
 ### Install git from https://git-for-windows.github.io/
 If you run into a lot of problems getting git installed and working from command line in Windows, the following video will show the steps in more detail for installing git bash.
 https://www.youtube.com/watch?v=albr1o7Z1nw
