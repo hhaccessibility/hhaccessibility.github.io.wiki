@@ -25,6 +25,7 @@ If you don't have a directory for php 7 or later, download a zip from http://win
 This step is complete when you can open a terminal/console window, type 'php -v' and see 7 or later.
 
 ### Verify that the JSON datatype is supported in your database server
+- If you installed MySQL, check the version.  You can run a command like 'mysql -V' to see it.
 - JSON was introduced in MySQL 5.7.8 so if you have an older version, upgrade it.  You're encouraged to use the latest version of MySQL.
 - If you installed MariaDB instead of MySQL, install MySQL also and make sure it is at least version 5.7.8.
 
