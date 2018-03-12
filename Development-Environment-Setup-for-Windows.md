@@ -72,4 +72,13 @@ Substitute {your github username} with your github username.  The URL should mat
 1. php artisan migrate
 1. php artisan db:seed
 
+### Add upstream remote
+
+Run the following command:
+git remote add upstream https://github.com/hhaccessibility/hhaccessibility.github.io.git
+
+Test that the command worked by trying to get latest on your master branch.
+1. git checkout master
+1. git pull upstream master
+
 For more detail on what those commands do and mean, consult app\README.md.
