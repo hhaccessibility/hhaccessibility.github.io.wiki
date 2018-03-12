@@ -39,7 +39,7 @@ Run something like this:
 
 1.	Commit changes to your non-master branch like issue-63 if there are any.
 2.	git checkout master
-3.	git pull origin master
+3.	git pull upstream master
 
 ***Say you want to get latest changes on a branch you’re working on:***
 
