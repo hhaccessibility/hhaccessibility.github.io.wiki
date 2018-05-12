@@ -73,6 +73,16 @@ Substitute {your github username} with your github username.  The URL should mat
 1. php artisan migrate
 1. php artisan db:seed
 
+### Possible errors and solutions
+
+#### Problem 1:
+An error message similar to:
+file_put_contents(hhaccessibility.github.io/app/bootstrap/cache/services.php): failed to open stream: Permission denied
+
+#### Solution:
+php artisan optimize --force
+
+
 ### Add upstream remote
 
 Run the following command:
