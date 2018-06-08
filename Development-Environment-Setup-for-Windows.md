@@ -84,7 +84,10 @@ php artisan optimize --force
 
 ### Problem 2:
 You see an error message like:
+RunTimeException in compiled.php
 The only supported ciphers are AES-128-CBC and AES-256-CBC
+
+This problem is discussed more at: https://github.com/laravel/framework/issues/9080
 
 ### Solution:
 Run the following commands:
