@@ -82,6 +82,15 @@ file_put_contents(hhaccessibility.github.io/app/bootstrap/cache/services.php): f
 #### Solution:
 php artisan optimize --force
 
+### Problem 2:
+You see an error message like:
+The only supported ciphers are AES-128-CBC and AES-256-CBC
+
+### Solution:
+Run the following commands:
+php artisan key:generate
+php artisan config:clear
+
 
 ### Add upstream remote
 
