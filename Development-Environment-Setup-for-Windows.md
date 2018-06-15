@@ -82,7 +82,7 @@ file_put_contents(hhaccessibility.github.io/app/bootstrap/cache/services.php): f
 #### Solution:
 php artisan optimize --force
 
-### Problem 2:
+#### Problem 2:
 You see an error message like:
 RunTimeException in compiled.php
 The only supported ciphers are AES-128-CBC and AES-256-CBC
