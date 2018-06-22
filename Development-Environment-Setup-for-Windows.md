@@ -72,6 +72,8 @@ Substitute {your github username} with your github username.  The URL should mat
 1. Hit CTRL and C or CTRL and x at the same time to stop the server.
 1. php artisan migrate
 1. php artisan db:seed
+1. ./vendor/bin/phpunit in Linux/Unix/Mac or "vendor/bin/phpunit.bat" in Windows
+	This should run all automated tests and they should all pass.
 
 ### Possible errors and solutions
 
