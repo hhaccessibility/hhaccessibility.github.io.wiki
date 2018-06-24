@@ -65,6 +65,15 @@ Substitute {your github username} with your github username.  The URL should mat
 ### Create Database
 1. Create a mysql database called hhaccessibility.  You can use mysql command line or phpmyadmin to do this.
 
+### Add upstream remote
+
+Run the following command:
+git remote add upstream https://github.com/hhaccessibility/hhaccessibility.github.io.git
+
+Test that the command worked by trying to get latest on your master branch.
+1. git checkout master
+1. git pull upstream master
+
 ### Test that everything worked.
 1. cd c:\accesslocator\hhaccessibility.github.io\app
 1. gulp
@@ -75,6 +84,7 @@ Substitute {your github username} with your github username.  The URL should mat
 1. ./vendor/bin/phpunit in Linux/Unix/Mac or "vendor/bin/phpunit.bat" in Windows
 	This should run all automated tests and they should all pass.
 
+For more detail on what those commands do and mean, consult app\README.md.
 ### Possible errors and solutions
 
 #### Problem 1:
@@ -97,14 +107,3 @@ Run the following commands:
 php artisan key:generate
 php artisan config:clear
 
-
-### Add upstream remote
-
-Run the following command:
-git remote add upstream https://github.com/hhaccessibility/hhaccessibility.github.io.git
-
-Test that the command worked by trying to get latest on your master branch.
-1. git checkout master
-1. git pull upstream master
-
-For more detail on what those commands do and mean, consult app\README.md.
