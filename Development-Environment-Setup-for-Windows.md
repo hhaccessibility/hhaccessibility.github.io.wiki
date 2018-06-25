@@ -83,6 +83,7 @@ Test that the command worked by trying to get latest on your master branch.
 1. php artisan db:seed
 1. ./vendor/bin/phpunit in Linux/Unix/Mac or "vendor/bin/phpunit.bat" in Windows
 	This should run all automated tests and they should all pass.
+1. Open http://localhost:8000 and you should see the website looking similar to it does at https://app.accesslocator.com.  The Maps probably won't work but that can be fixed later.
 
 For more detail on what those commands do and mean, consult app\README.md.
 ### Possible errors and solutions
