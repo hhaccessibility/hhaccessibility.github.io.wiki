@@ -46,6 +46,7 @@ Substitute {your github username} with your github username.  The URL should mat
 
 ### Install npm.
 1. Consider if you're using 64 bit windows or not and pick the appropriate installer from https://nodejs.org/en/download/
+1. Verify that you have at least version 8.11.3 using "node -v".
 
 ### Install gulp.
 1. The following commands should work.
