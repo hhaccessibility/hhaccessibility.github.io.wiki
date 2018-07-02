@@ -15,12 +15,12 @@ If you run into errors about missing vc dll files, install the Visual Studio run
 
 This step will be finished when you can run WAMP, see it go red, orange, and finally green.
 
-### Upgrade PHP to version 7 or later.
-1. Open a terminal and run 'php -v' to see if you have 7 or later.  If it says 7.0 or 7.1, proceed to the next step.  5.6 is too old.
+### Upgrade PHP to version 7.1 or later.
+1. Open a terminal and run 'php -v' to see if you have 7.1 or later.  If it says 7.1, proceed to the next step.  5.6 is too old.
 ***
-Check if you have a folder like C:\wamp\bin\php\php7.0.10 with your wamp installation.  If you have a directory for 7 or later, add it to your PATH environment variable.
+Check if you have a folder like C:\wamp\bin\php\php7.1.10 with your wamp installation.  If you have a directory for 7.1 or later, add it to your PATH environment variable.
 ***
-If you don't have a directory for php 7 or later, download a zip from http://windows.php.net/qa/.  Extracting to a subdirectory of C:\wamp\bin\php would be good.  Update your PATH environment variable to include your new directory containing php.exe.
+If you don't have a directory for php 7.1 or later, download a zip from http://windows.php.net/qa/.  Extracting to a subdirectory of C:\wamp\bin\php would be good.  Update your PATH environment variable to include your new directory containing php.exe.
 ***
 This step is complete when you can open a terminal/console window, type 'php -v' and see 7 or later.
 
