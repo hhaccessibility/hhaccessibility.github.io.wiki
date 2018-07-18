@@ -103,7 +103,7 @@ The only supported ciphers are AES-128-CBC and AES-256-CBC
 
 This problem is discussed more at: https://github.com/laravel/framework/issues/9080
 
-### Solution:
+#### Solution:
 Double check that you copied the .env file from email as mentioned near the composer install step.
 Run the following commands:
 php artisan key:generate
