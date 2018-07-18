@@ -109,3 +109,8 @@ Run the following commands:
 php artisan key:generate
 php artisan config:clear
 
+#### Problem 3:
+Argument 1 passed to Collective\Html\FormBuilder::setSessionStore() must be an instance of Illuminate\Contracts\Session\Session
+
+#### Solution:
+delete ./bootstrap/cache/compiled.php
