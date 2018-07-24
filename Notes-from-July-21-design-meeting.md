@@ -1,4 +1,4 @@
-# Meeting Notes, Saturday July 21 2018
+## Saturday July 21 2018
 
 @ UWindsor, Essex Hall, MAC Room 120
 Time: 10 am to 1 pm
@@ -59,7 +59,7 @@ Selenium Tests?
 * Open issue on making users stay logged in for 24 hours **[Hardik]**
 * Open issue on making search results start with map and then have the option for table **[Matthew]**
 -If user is using a screen reader then it should start with the table
-* Provide shorter names for accessibility criteria [Blandine]
+* Provide shorter names for accessibility criteria **[Blandine]**
 - Use the shorter names for the profile and the rating view
 
 X = [0,49.999]
