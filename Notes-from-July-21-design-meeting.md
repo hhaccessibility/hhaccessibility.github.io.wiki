@@ -11,24 +11,25 @@ Time: 10 am to 1 pm
 
 ### Testing Issues
 -Include instructions on how to test all issues
--If its a large issue, also provide unit test cases with the PR
+-If its a large issue, also provide unit test cases with request (PR?)
 
-Could implement Travis for automated testing on GitHub
+Travis is implemented for automated testing on GitHub. Will make it easy to find if a fix breaks the existing code
 
 Selenium Tests?
 -Could be slowed down by timeouts
 -Not a priority
 
 ### Possible inclusion of voice recognition
--Siri compatibility
+-Siri compatibility 
+Open an issue for this **[Matthew]**
 
-### Email Verification Problems
+### Email Verification Problems **[Hardik]**
 -Might be fixed with new code
 -New button to "Resend Verification Link"
 -will have the same interface as "Forgot Password"
 
 ### 2 Scroll Bars Issue
--Should be fixed with Hardik's PR
+-Should be fixed with Hardik's request (PR?)
 
 ### Change Percentages
 -Users do not like the display of percentages
@@ -55,13 +56,21 @@ Selenium Tests?
 -Ratings that are years old should hold less value
 -Need to figure out how long a rating should hold its peak value before dropping
 
+### Location search output
+Open issues for each below ### [Matthew]
+-change default search radius to 10 km
+-remove percentages and add
+-provide sketch/visual of new page **[Matthew]**
+
 ### Other
 * Open issue on making users stay logged in for 24 hours **[Hardik]**
 * Open issue on making search results start with map and then have the option for table **[Matthew]**
 -If user is using a screen reader then it should start with the table
-* Provide shorter names for accessibility criteria **[Blandine]**
+* Open an issue to provide shorter names for accessibility criteria **[Blandine]**
 - Use the shorter names for the profile and the rating view
 
+### New Display of accessibility information
+Open an issue and provide sketch/visual of new page **[Matthew]**
 X = [0,49.999]
 ✓ = [50,100]
 (number of selected accessibility criteria in brackets) - For Universal view, all criteria are displayed by default.
