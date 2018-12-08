@@ -114,3 +114,10 @@ Argument 1 passed to Collective\Html\FormBuilder::setSessionStore() must be an i
 
 #### Solution:
 delete ./bootstrap/cache/compiled.php
+
+#### Problem 4:
+An error message similar to:
+bootstrap/../vendor/autoload.php. Failed to open stream: No such file or directory. The "vendor" folder does not exist.
+
+#### Solution:
+composer update --no-scripts
