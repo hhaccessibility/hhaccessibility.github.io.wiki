@@ -82,7 +82,7 @@ Test that the command worked by trying to get latest on your master branch.
 1. Hit CTRL and C or CTRL and x at the same time to stop the server.
 1. php artisan migrate
 1. php artisan db:seed
-1. composer all <space><space>This should run all automated tests and they should all pass.
+1. composer all <br />This should run all automated tests and they should all pass.
 1. Open http://localhost:8000 and you should see the website looking similar to it does at https://app.accesslocator.com.  The Maps probably won't work but that can be fixed later.
 
 For more detail on what those commands do and mean, consult app\README.md.
