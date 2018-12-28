@@ -104,8 +104,8 @@ This problem is discussed more at: https://github.com/laravel/framework/issues/9
 
 #### Solution:
 Double check that you copied the .env file from email as mentioned near the composer install step.
-Run the following commands:
-php artisan key:generate
+Run the following commands:<br />
+php artisan key:generate<br />
 php artisan config:clear
 
 #### Problem 3:
