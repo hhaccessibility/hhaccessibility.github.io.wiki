@@ -56,6 +56,8 @@ Substitute {your github username} with your github username.  The URL should mat
 1. npm install -g gulp-cli
 1. npm install gulp
 
+### Create Database
+***
 1. Create a MySQL database named hhaccessibility.  You can do this using phpmyadmin in a web browser while running WAMP installation or using the mysql command in a terminal.
 ### Install composer.
 1. Download the installer executable from https://getcomposer.org/download/ and run it.
